@@ -57,11 +57,7 @@
     "minimatch@^3": {
       "brace-expansion": ">=1.1.18 <2"
     },
-    "minimatch@^9": {
-      "brace-expansion": ">=2.1.7 <3"
-    },
-    "minimatch@^10": {
-      "brace-expansion": ">=5.0.12 <6"
-    }
+    "glob": ">=14.0.6 <15",
+    "minimatch": ">=11.0.1 <12"
   }
 }
